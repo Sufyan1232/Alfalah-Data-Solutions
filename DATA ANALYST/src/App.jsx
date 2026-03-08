@@ -140,7 +140,7 @@ export default function App() {
           
           {/* Contact Me button opens Gmail */}
           <a
-            href="mailto:abdullahchattha1147@gmail.com"
+            href="mailto:alfalahdatasolutions@gmail.com"
             style={{
               display: 'inline-flex',
               alignItems: 'center',
